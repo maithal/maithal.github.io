@@ -1,6 +1,6 @@
 # Latest News & Milestones
 
-- **[Dec 2026] Conference Attendance:** Attended **NeurIPS 2026**, supported by a **NeurIPS Travel Grant**.
+- **[Dec 2026] Conference Attendance:** Attending **NeurIPS 2026** and presenting poster on *PLACID*, supported by a **NeurIPS Travel Grant**.
 - **[Nov 2026] Conference Presentation:** Presented poster on *PLACID* at the **AMIA Symposium** (Dallas, TX).
 - **[Sep 2026] Community Recognition:** Officially recognized and verified member of the [Influential Women](https://influentialwomen.com/profile/manjushree-aithal) community.
 - **[Aug 2026] Conference Presentation:** Presented poster on *LadderTeam* at the **ACM AI Leadership Summit** (Atlanta, GA), supported by an ACM AI Summit Travel Grant.
