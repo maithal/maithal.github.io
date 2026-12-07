@@ -5,7 +5,7 @@
 1. **LadderTeam: Dual-Agent Laddering Elicitation Framework**  
    *Aithal, M., Kotz, A., & Mitchell, J. (2026).*  
    *ACM AI Summit 2026* | arXiv preprint `arXiv:2608.17029`.  
-   Links: [arXiv](https://arxiv.org/abs/2608.17029) | [Code (GitHub)](https://github.com/TheMitchellLab/Laddering-Module) | [Dataset (Hugging Face)](https://huggingface.co/datasets/maithal05/ladderteam-transcripts)
+   Links: [arXiv](https://arxiv.org/abs/2608.17029) | [Code (GitHub)](https://github.com/TheMitchellLab/Laddering-Module) | [Dataset (Hugging Face)](https://huggingface.co/datasets/maithal05/ladderteam-transcripts) | [Kudos](https://link.growkudos.com/1evfe9um41s)
 
 2. **PLACID: Privacy-preserving Large language models for Acronym Clinical Inference and Disambiguation**  
    *Aithal, M., Kotz, A., & Mitchell, J. (2026).*  

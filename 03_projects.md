@@ -15,7 +15,7 @@
 - **Solution:** Designed an autonomous dual-agent architecture (Interviewer & Judge) supporting ACV, 5-Whys, and JTBD probing techniques.
 - **Architecture:** 5-step state-gated conversational loop with drift detection and a background evaluation judge scoring dialogue without interrupting user flow.
 - **Impact:** 99.1% chain convergence (214 of 216 runs), 81.0% ground-truth actionable match, and zero conversational drift across 216 controlled simulation runs.
-- **Status:** Preprint on arXiv ([arXiv:2608.17029](https://arxiv.org/abs/2608.17029)) | [Lab Project Page](https://www.jamphd.com/clarifai.html) | Poster at ACM AI Leadership Summit 2026.
+- **Status:** Preprint on arXiv ([arXiv:2608.17029](https://arxiv.org/abs/2608.17029)) | [Lab Project Page](https://www.jamphd.com/clarifai.html) | [Kudos](https://link.growkudos.com/1evfe9um41s) | Poster at ACM AI Leadership Summit 2026.
 
 ---
 

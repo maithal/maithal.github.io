@@ -36,6 +36,7 @@
 
 ## Honors & Awards
 
+- **NeurIPS Travel Grant** | NeurIPS (2026)
 - **CU Innovations Fellowship** | CU Anschutz (FY 2026/27)
 - **ACM AI Summit Travel Grant** | ACM (2026)
 - **SVP Individual Excellence Award** | Lenovo (FY 2024/25)
